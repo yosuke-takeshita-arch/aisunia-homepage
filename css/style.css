@@ -399,6 +399,17 @@ ul, ol { list-style: none; }
   margin-bottom: 12px;
 }
 
+.service-card__for {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-slate-dark);
+  background: var(--color-gray);
+  border-radius: var(--radius-sm);
+  padding: 8px 12px;
+  margin-bottom: 16px;
+  line-height: 1.6;
+}
+
 .service-card__desc {
   font-size: 0.875rem;
   color: var(--color-text-sub);
