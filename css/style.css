@@ -230,7 +230,7 @@ ul, ol { list-style: none; }
   align-items: center;
   background: var(--color-navy);
   overflow: hidden;
-  padding-top: 68px;
+  padding: 100px 0 120px;  /* 上=固定ヘッダー／下=SCROLL表示の分を確保（重なり防止） */
 }
 
 .hero__bg {
@@ -430,6 +430,36 @@ ul, ol { list-style: none; }
   height: 6px;
   border-radius: 50%;
   background: var(--color-red);
+}
+
+/* ========================================
+   Philosophy (経営理念)
+   ======================================== */
+.philosophy {
+  margin-top: clamp(48px, 7vw, 80px);
+  padding: clamp(32px, 5vw, 48px) 0;
+  border-top: 1px solid var(--color-gray-mid);
+  border-bottom: 1px solid var(--color-gray-mid);
+  text-align: center;
+}
+
+.philosophy__label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-slate-dark);
+  letter-spacing: 0.2em;
+  margin-bottom: 16px;
+}
+
+.philosophy__text span { display: inline-block; }
+
+.philosophy__text {
+  max-width: 760px;
+  margin: 0 auto;
+  font-size: clamp(1.05rem, 2.2vw, 1.35rem);
+  font-weight: 700;
+  color: var(--color-navy);
+  line-height: 1.9;
 }
 
 /* ========================================
