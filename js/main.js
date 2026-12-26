@@ -1,6 +1,14 @@
 'use strict';
 
 /* ========================================
+   Footer: コピーライトの年（日本時間で自動切り替え）
+   privacy.html はフォームが無く後半の処理で止まるため、先頭に置く
+   ======================================== */
+const JST_OFFSET_MS = 9 * 60 * 60 * 1000;
+document.getElementById('copyrightYear').textContent =
+  new Date(Date.now() + JST_OFFSET_MS).getUTCFullYear();
+
+/* ========================================
    Header: scroll shadow
    ======================================== */
 const header = document.getElementById('header');
